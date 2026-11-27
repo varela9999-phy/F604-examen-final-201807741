@@ -1,5 +1,5 @@
 
-/*Ejercicio 5: contar palabars */
+/*Ejercicio 6: contar lineas,palabras y caracteres */
 #include <stdio.h>
 
 #define YES 1
