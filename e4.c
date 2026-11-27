@@ -1,5 +1,3 @@
-//°F = (°C × 9/5) + 32
-
 
 /*Ejercicio 4: calculo de Celcius a Fahrenheit */
 #include <stdio.h>
@@ -7,6 +5,7 @@ int main() {
     int lower, upper, step;
     float farh, celcius;
 
+    // los steps cambian respecto del ejercicio de Fahrenhit que era sobre 20 pasos
     lower = 0;
     upper = 100;
     step = 10;
