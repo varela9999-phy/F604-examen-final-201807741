@@ -1,10 +1,4 @@
-Linea con espacios al final    
-Linea con tabulacion al final		
-Linea mezclada al final 	 	 
+hola mundo 		
+texto con espacio  
 
-   	
-a yo sol casa programa algoritmo electroencefalografista
-
-Esta es una linea deliberadamente muy larga que supera por mucho el limite estandar de los ochenta caracteres para poner a prueba los buffers.
-	Palabra tabulada al inicio
-Ultima linea sin salto de linea al final
+   
