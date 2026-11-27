@@ -12,3 +12,6 @@ Carnet: 201807741
 | 5 | e5.c | Completo | |
 | 6 | e6.c | Completo | |
 | 7 | e7.c | Completo | |
+| 8 | e8.c | Completo | |
+| 9 | e9.c | incompleto | no logré hacer que aparecieran los caracteres < \b - |
+| 10 | e10.c |  | |
