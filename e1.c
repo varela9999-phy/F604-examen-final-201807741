@@ -2,10 +2,10 @@
 #include <stdio.h>
 int main() {
     int numero;
-    
-    printf("Ingrese un valor entero");
+
+    printf("Ingrese un valor entero\n");
     scanf("%d", &numero);
-    printf("Salida: ", &numero);
+    printf("Salida: %d", numero);
 
     return 0;
 }
