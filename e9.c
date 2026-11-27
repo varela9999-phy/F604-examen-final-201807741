@@ -1,3 +1,4 @@
+/*Ejercicio 9: convertir tabulaciones en la secuencia >\b-*/
 #include <stdio.h>
 
 int main(void) {
