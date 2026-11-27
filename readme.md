@@ -3,4 +3,7 @@ Carnet: 201807741
 
 ## Estado de los ejercicios
 
-- e1: completado
+| Ejercicio | Archivo | Estado | Notas |
+|-----------|---------|------------|--------------------------------|
+| 1 | e1.c | Completo | |
+| 2 | e2.c | Compreto | |
